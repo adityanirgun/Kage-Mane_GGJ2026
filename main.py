@@ -30,6 +30,15 @@ class Window(pyglet.window.Window):
 
 if __name__ == '__main__':
     pyglet.resource.path = ['resource/media']
+     # if getattr(sys, 'frozen', False):
+    #     base_path = sys._MEIPASS
+    # else:
+    #     base_path = os.path.dirname(__file__)
+
+    # pyglet.resource.path = [
+    #     os.path.join(base_path, "resources", "media"),
+    # ]
+
     pyglet.resource.reindex()
     clock = pyglet.clock
     window = Window(style=pyglet.window.Window.WINDOW_STYLE_BORDERLESS, vsync=False)
